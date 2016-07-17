@@ -1,5 +1,7 @@
 This is a guide I wrote when I investigated pocketstation and how to emulate it. I should update it sometime...
 
+Get the pastebin: http://pastebin.com/n5Cd4YAJ
+
 FF8 Chocobo World Pocketstation - Emulation and Editing guide by suloku
 _______________________________________________________________________
 
@@ -103,7 +105,7 @@ Note 2: I have successfully found A rank items with ID 0281 by manually changing
 
 There might be other things, but this is what we really care.
 
-
+@
   Rank     Max.   Max.     Probability of item   #ID   ID  
   Number - HP   - Weapon -   A    B    C    D  -     - requirement
   ------------------------------------------------------------------------
@@ -114,7 +116,7 @@ There might be other things, but this is what we really care.
     04   - 33   - 9698   -   2%  10%  28%  60% -   9 - Ending in 77
     05   - 32   - 9698   -   0%?  5%  25%  70% -  90 - Ending in 7
     06   - 31   - 9698?  -   0%   5%  15%  80% - 880 - Any other number
-
+@
 note: from my personal experience, rank 1 (211 ID) item percentages doesn't seem to be 25% for all, as D rank items seem to be much more rare than the others, and C items as well. They seemed more like 40-40-15-5.
 
 
